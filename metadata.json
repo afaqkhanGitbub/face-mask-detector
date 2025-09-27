@@ -1,0 +1,5 @@
+{
+  "name": "AI Face Mask Remover",
+  "description": "An intelligent tool that uses AI to remove face masks from images, revealing the full face underneath.",
+  "requestFramePermissions": []
+}
